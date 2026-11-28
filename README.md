@@ -148,7 +148,8 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
-![Uploading digi ex 6.png…]()
+<img width="1920" height="1080" alt="digi ex 6" src="https://github.com/user-attachments/assets/00ccd5ca-e420-4143-b450-ce864533acc3" />
+
 
 
 
